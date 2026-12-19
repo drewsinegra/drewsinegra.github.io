@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+<link rel="stylesheet" href="style.css">
+<title>Outside · Drew Sinegra</title>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="name" href="index.html">Drew Sinegra</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html">Work</a></li>
+      <li><a href="outside.html" class="active">Outside</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-head">
+    <h1>Outside</h1>
+    <p>What I do when I'm not at work.</p>
+  </div>
+
+  <!--
+    HOW TO ADD PHOTOS
+    1. Put your photo in the photos/ folder of the repo (e.g. photos/moab.jpg).
+    2. Copy a <figure> line below, change the file name and the caption.
+    Until a photo exists, its spot shows the caption on a colored box.
+    To add a new album, copy a whole <section class="album"> block.
+  -->
+
+  <section class="album">
+    <h2>Bikes</h2>
+    <p>Mountain biking, mostly.</p>
+    <div class="gallery">
+      <figure><div class="frame"><img src="photos/bike-1.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+      <figure><div class="frame"><img src="photos/bike-2.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+      <figure><div class="frame"><img src="photos/bike-3.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="album">
+    <h2>Snow</h2>
+    <p>Skiing and winter trips.</p>
+    <div class="gallery">
+      <figure><div class="frame"><img src="photos/ski-1.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+      <figure><div class="frame"><img src="photos/ski-2.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+      <figure><div class="frame"><img src="photos/ski-3.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="album">
+    <h2>Side projects</h2>
+    <p>Things I build for fun.</p>
+    <div class="gallery">
+      <figure><div class="frame"><img src="photos/project-1.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+      <figure><div class="frame"><img src="photos/project-2.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+      <figure><div class="frame"><img src="photos/project-3.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+    </div>
+  </section>
+
+  <footer>© 2026 Drew Sinegra</footer>
+</div>
+<script>
+  // If a photo file doesn't exist yet, show its caption on a colored box instead.
+  document.querySelectorAll('.gallery img').forEach(function (img) {
+    function swap() { img.parentElement.textContent = img.alt; }
+    if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener('error', swap);
+  });
+</script>
+</body>
+</html>

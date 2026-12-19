@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+<link rel="stylesheet" href="style.css">
+<title>Work · Drew Sinegra</title>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a class="name" href="index.html">Drew Sinegra</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="work.html" class="active">Work</a></li>
+      <li><a href="outside.html">Outside</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-head">
+    <h1>Work</h1>
+    <p>Some problems I've worked on.</p>
+  </div>
+
+  <div class="cards">
+    <!-- To add a project: copy one <div class="card"> ... </div> block and edit it. -->
+
+    <div class="card">
+      <p class="label">Vaccine formulation</p>
+      <h3>Too many formulations to test</h3>
+      <p>Replaced big designed-experiment screens with Bayesian optimization and active learning, so each round picks the most informative next batch.</p>
+      <p class="result">About half the analytical work, and a better final candidate.</p>
+    </div>
+
+    <div class="card">
+      <p class="label">Protein nanoparticles</p>
+      <h3>Simulations that agree with anything</h3>
+      <p>Paired high-throughput screening and solution biophysics with MD, so the simulations propose residue-level reasons for instability that get checked back in the lab.</p>
+      <p class="result">A reusable workflow, written up in a submitted paper.</p>
+    </div>
+
+    <div class="card">
+      <p class="label">ML benchmarking</p>
+      <h3>Is the GNN actually better?</h3>
+      <p>Added a format-aware baseline to a multispecific-antibody GNN benchmark and tested both models with realistic assay noise. Most of the GNN's edge was just identifying the format.</p>
+      <a class="more" href="https://github.com/drewsinegra/gnn-noise-multispecifics">Repo →</a>
+    </div>
+
+    <div class="card">
+      <p class="label">Diagnostics</p>
+      <h3>Two clinical assays to market</h3>
+      <p>Developed and validated two automated assays at Siemens within five months, then led the cross-functional team that commercialized them.</p>
+      <p class="result">Time to market cut by half.</p>
+    </div>
+
+    <div class="card">
+      <p class="label">Lab tooling</p>
+      <h3>LC-MS peak alignment</h3>
+      <p>A small Streamlit app for aligning mass-spec peaks across samples instead of doing it by hand.</p>
+      <a class="more" href="https://github.com/drewsinegra/LC-MS-peak-alignment-app">Repo →</a>
+    </div>
+
+    <div class="card">
+      <p class="label">Tech-bio landscape</p>
+      <h3>AI drug discovery, charted</h3>
+      <p>17 AI-bio companies plotted by funding, stage, and how far their pipelines have actually gotten.</p>
+      <a class="more" href="https://github.com/drewsinegra/techbio-charts">Charts →</a>
+    </div>
+  </div>
+
+  <footer>© 2026 Drew Sinegra</footer>
+</div>
+</body>
+</html>
