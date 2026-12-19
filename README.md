@@ -1,2 +1,2 @@
 # drewsinegra.github.io
-repo for GitHub.io page 
+check out my page ;) let's have some discourse with each other
