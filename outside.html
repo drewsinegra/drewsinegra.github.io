@@ -66,11 +66,44 @@
 
   <footer>© 2026 Drew Sinegra</footer>
 </div>
+<div class="lightbox" id="lightbox">
+  <button class="close" aria-label="Close">×</button>
+  <button class="prev" aria-label="Previous photo">‹</button>
+  <img alt="">
+  <p></p>
+  <button class="next" aria-label="Next photo">›</button>
+</div>
 <script>
   // If a photo file is missing, show its caption on a colored box instead.
   document.querySelectorAll('.gallery img').forEach(function (img) {
     function swap() { img.parentElement.textContent = img.alt; }
     if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener('error', swap);
+  });
+
+  // Click a photo to see it full size. Esc or click to close, arrow keys to move.
+  var box = document.getElementById('lightbox');
+  var big = box.querySelector('img'), cap = box.querySelector('p');
+  var photos = Array.prototype.slice.call(document.querySelectorAll('.gallery img'));
+  var current = 0;
+  function show(i) {
+    current = (i + photos.length) % photos.length;
+    var img = photos[current];
+    var fig = img.closest('figure');
+    big.src = img.src;
+    big.alt = img.alt;
+    cap.textContent = fig.querySelector('figcaption') ? fig.querySelector('figcaption').textContent : '';
+    box.classList.add('open');
+  }
+  function hide() { box.classList.remove('open'); }
+  photos.forEach(function (img, i) { img.addEventListener('click', function () { show(i); }); });
+  box.querySelector('.prev').addEventListener('click', function (e) { e.stopPropagation(); show(current - 1); });
+  box.querySelector('.next').addEventListener('click', function (e) { e.stopPropagation(); show(current + 1); });
+  box.addEventListener('click', hide);
+  document.addEventListener('keydown', function (e) {
+    if (!box.classList.contains('open')) return;
+    if (e.key === 'Escape') hide();
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
   });
 </script>
 </body>
