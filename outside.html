@@ -27,47 +27,47 @@
   </div>
 
   <!--
-    HOW TO ADD PHOTOS
-    1. Put your photo in the photos/ folder of the repo (e.g. photos/moab.jpg).
-    2. Copy a <figure> line below, change the file name and the caption.
-    Until a photo exists, its spot shows the caption on a colored box.
+    HOW TO ADD A PHOTO
+    1. Upload it to the photos/ folder (simple name, no spaces, .jpeg or .jpg).
+    2. Copy any <figure> line below, change the file name and the caption (it appears twice).
+    The file name must match exactly, including capitals and .jpeg vs .jpg.
     To add a new album, copy a whole <section class="album"> block.
   -->
 
   <section class="album">
     <h2>Bikes</h2>
-    <p>Mountain biking, mostly.</p>
+    <p>Gravel, road, and watching the pros.</p>
     <div class="gallery">
-      <figure><div class="frame"><img src="photos/bike-1.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
-      <figure><div class="frame"><img src="photos/bike-2.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
-      <figure><div class="frame"><img src="photos/bike-3.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+      <figure><div class="frame"><img src="photos/dirt_roulette.jpeg" alt="Dirt Roulette" loading="lazy"></div><figcaption>Dirt Roulette</figcaption></figure>
+      <figure><div class="frame"><img src="photos/poolesville.PNG" alt="Poolesville" loading="lazy"></div><figcaption>Poolesville</figcaption></figure>
+      <figure><div class="frame"><img src="photos/pogi.jpeg" alt="Watching Pogačar race" loading="lazy"></div><figcaption>Watching Pogačar race</figcaption></figure>
+      <figure><div class="frame"><img src="photos/selfie.jpeg" alt="Coffee stop" loading="lazy"></div><figcaption>Coffee stop</figcaption></figure>
     </div>
   </section>
 
   <section class="album">
-    <h2>Snow</h2>
-    <p>Skiing and winter trips.</p>
+    <h2>Mountains</h2>
+    <p>Hiking and snow.</p>
     <div class="gallery">
-      <figure><div class="frame"><img src="photos/ski-1.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
-      <figure><div class="frame"><img src="photos/ski-2.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
-      <figure><div class="frame"><img src="photos/ski-3.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+      <figure><div class="frame"><img src="photos/bigelowtraverse.jpeg" alt="Bigelow traverse" loading="lazy"></div><figcaption>Bigelow traverse</figcaption></figure>
+      <figure><div class="frame"><img src="photos/breck.jpeg" alt="Breckenridge" loading="lazy"></div><figcaption>Breckenridge</figcaption></figure>
+      <figure><div class="frame"><img src="photos/pp3.jpeg" alt="Winter ridgeline" loading="lazy"></div><figcaption>Winter ridgeline</figcaption></figure>
     </div>
   </section>
 
   <section class="album">
-    <h2>Side projects</h2>
-    <p>Things I build for fun.</p>
+    <h2>Everything else</h2>
+    <p>Races on foot and time on the water.</p>
     <div class="gallery">
-      <figure><div class="frame"><img src="photos/project-1.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
-      <figure><div class="frame"><img src="photos/project-2.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
-      <figure><div class="frame"><img src="photos/project-3.jpg" alt="Caption goes here"></div><figcaption>Caption goes here</figcaption></figure>
+      <figure><div class="frame"><img src="photos/phillymarathon.jpeg" alt="Philly Marathon" loading="lazy"></div><figcaption>Philly Marathon</figcaption></figure>
+      <figure><div class="frame"><img src="photos/fish.jpeg" alt="Brown trout" loading="lazy"></div><figcaption>Brown trout</figcaption></figure>
     </div>
   </section>
 
   <footer>© 2026 Drew Sinegra</footer>
 </div>
 <script>
-  // If a photo file doesn't exist yet, show its caption on a colored box instead.
+  // If a photo file is missing, show its caption on a colored box instead.
   document.querySelectorAll('.gallery img').forEach(function (img) {
     function swap() { img.parentElement.textContent = img.alt; }
     if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener('error', swap);
