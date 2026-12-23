@@ -22,14 +22,28 @@
     </ul>
   </nav>
 
-  <header class="hero">
-    <div>
-      <div class="intro">
-        <!-- Your photo: upload it as photos/headshot.jpeg (a square-ish crop works best). Until then, initials show. -->
+  <main class="home">
+
+    <!-- LEFT COLUMN: photo, name, description, links -->
+    <div class="home-left">
+      <!-- Your photo: upload it as photos/headshot.jpeg (square-ish crop). Until then, initials show. -->
+      <div class="avatar">
+        <svg class="orbits" viewBox="0 0 200 200" aria-hidden="true">
+          <g class="orbit">
+            <circle cx="100" cy="8" r="6" fill="#d9572b"/><circle cx="192" cy="100" r="6" fill="#1f6f6a"/>
+            <circle cx="100" cy="192" r="6" fill="#d9572b"/><circle cx="8" cy="100" r="6" fill="#1f6f6a"/>
+          </g>
+          <g class="orbit2">
+            <circle cx="165" cy="35" r="4" fill="#1f6f6a" opacity=".7"/><circle cx="165" cy="165" r="4" fill="#d9572b" opacity=".7"/>
+            <circle cx="35" cy="165" r="4" fill="#1f6f6a" opacity=".7"/><circle cx="35" cy="35" r="4" fill="#d9572b" opacity=".7"/>
+          </g>
+        </svg>
         <div class="headshot"><img src="photos/headshot.jpeg" alt="Drew Sinegra" onerror="this.remove()"><span>DS</span></div>
-        <h1>Drew Sinegra</h1>
       </div>
+
+      <h1>Drew Sinegra</h1>
       <p class="lede">I'm working on engineering the next generation of therapeutics, vaccines, and the models used to understand them.</p>
+
       <ul class="links">
         <li><a href="mailto:sinegraandrew@gmail.com">Email</a></li>
         <li><a href="https://github.com/drewsinegra">GitHub</a></li>
@@ -38,24 +52,15 @@
         <!-- <li><a href="https://YOURNAME.substack.com">Substack</a></li> -->
       </ul>
     </div>
-    <svg class="particle" viewBox="0 0 150 150" aria-hidden="true">
-      <circle cx="75" cy="75" r="30" fill="#fbe9e1" stroke="#d9572b" stroke-width="2"/>
-      <g class="orbit">
-        <circle cx="75" cy="22" r="7" fill="#d9572b"/><circle cx="128" cy="75" r="7" fill="#1f6f6a"/>
-        <circle cx="75" cy="128" r="7" fill="#d9572b"/><circle cx="22" cy="75" r="7" fill="#1f6f6a"/>
-      </g>
-      <g class="orbit2">
-        <circle cx="112" cy="38" r="5" fill="#1f6f6a" opacity=".7"/><circle cx="112" cy="112" r="5" fill="#d9572b" opacity=".7"/>
-        <circle cx="38" cy="112" r="5" fill="#1f6f6a" opacity=".7"/><circle cx="38" cy="38" r="5" fill="#d9572b" opacity=".7"/>
-      </g>
-    </svg>
-  </header>
 
-  <div class="tiles">
-    <a class="tile" href="work.html"><b>Work <span class="arrow">→</span></b><span>Problems I've worked on and the projects that came out of them.</span></a>
-    <a class="tile" href="outside.html"><b>Outside <span class="arrow">→</span></b><span>Bikes, mountains, and whatever else I'm up to.</span></a>
-    <a class="tile" href="https://github.com/drewsinegra/techbio-charts"><b>Charts <span class="arrow">→</span></b><span>Interactive charts on the AI-for-biotech landscape.</span></a>
-  </div>
+    <!-- RIGHT COLUMN: the three buttons, sitting lower than the name -->
+    <div class="home-right">
+      <a class="tile" href="work.html"><b>Work <span class="arrow">→</span></b><span>Problems I've worked on and the projects that came out of them.</span></a>
+      <a class="tile" href="outside.html"><b>Outside <span class="arrow">→</span></b><span>Bikes, mountains, and whatever else I'm up to.</span></a>
+      <a class="tile" href="https://github.com/drewsinegra/techbio-charts"><b>Charts <span class="arrow">→</span></b><span>Interactive charts on the AI-for-biotech landscape.</span></a>
+    </div>
+
+  </main>
 
   <footer>© 2026 Drew Sinegra</footer>
 </div>
