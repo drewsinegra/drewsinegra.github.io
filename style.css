@@ -142,3 +142,10 @@ footer { margin-top: 72px; font-size: 14px; color: var(--faint); }
   .avatar { width: 168px; height: 168px; }
   .headshot { inset: 21px; }
 }
+
+/* ---------- Home: story section ---------- */
+.story { max-width: 620px; margin-top: 88px; padding-top: 40px; border-top: 1px solid var(--rule); }
+.story h2 { font-size: 26px; margin: 0 0 14px; }
+.story h2 + p { margin-top: 0; }
+.story p { color: var(--muted); margin: 0 0 16px; }
+.story p + h2 { margin-top: 40px; }
