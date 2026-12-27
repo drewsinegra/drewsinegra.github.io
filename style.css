@@ -159,3 +159,11 @@ body.home-page .wrap { max-width: 1060px; }
   .sidebar { position: static; }
   .content p { font-size: 17px; }
 }
+
+/* ---------- Home: small top links ---------- */
+.toplinks { display: flex; justify-content: flex-end; gap: 22px; padding-top: 4px; }
+.toplinks a { color: var(--muted); text-decoration: none; font-size: 15px; }
+.toplinks a:hover { color: var(--accent); }
+.home { padding-top: 24px; }
+.content { padding-top: 64px; }
+.content h2 { font-size: 32px; }
