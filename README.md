@@ -1,2 +1,2 @@
 # drewsinegra.github.io
-check out my page ;) let's have some discourse with each other
+check out my page and feel free to leave me an email if you'd like to work together.
