@@ -10,14 +10,14 @@
 <title>Drew Sinegra</title>
 <meta name="description" content="Andrew Sinegra: scientist working on engineering the next generation of therapeutics, vaccines, and the models used to understand them.">
 </head>
-<body>
+<body class="home-page">
 <div class="wrap">
   <!-- No nav on the home page: the buttons on the right link to each page. -->
 
   <main class="home">
 
-    <!-- LEFT COLUMN: photo, name, description, links -->
-    <div class="home-left">
+    <!-- LEFT SIDEBAR: photo, name, one-liner, links, page buttons -->
+    <aside class="sidebar">
       <!-- Your photo: upload it as photos/headshot.jpeg (square-ish crop). Until then, initials show. -->
       <div class="avatar">
         <svg class="orbits" viewBox="0 0 200 200" aria-hidden="true">
@@ -44,30 +44,43 @@
         <!-- <li><a href="https://x.com/YOURHANDLE">X</a></li> -->
         <!-- <li><a href="https://YOURNAME.substack.com">Substack</a></li> -->
       </ul>
-    </div>
 
-    <!-- RIGHT COLUMN: the three buttons, sitting lower than the name -->
-    <div class="home-right">
+      <div class="tiles-col">
       <a class="tile" href="work.html"><b>Work <span class="arrow">→</span></b><span>Example problems I'm interested in, and the projects that came out of them.</span></a>
       <a class="tile" href="outside.html"><b>Outside <span class="arrow">→</span></b><span>Bike, run, and have fun.</span></a>
       <a class="tile" href="https://github.com/drewsinegra/techbio-charts"><b>Charts <span class="arrow">→</span></b><span>Interactive charts on the AI-for-biotech landscape.</span></a>
-    </div>
+      </div>
+    </aside>
 
-  </main>
+    <!-- MAIN COLUMN: what people should actually read -->
+    <div class="content">
 
-  <!--
-    ABOUT / STORY SECTION
-    Replace the bracketed filler with your own words. Each <p>...</p> is one paragraph.
-    Add a paragraph by copying a <p> line. Delete a heading + its paragraphs to drop a part.
-  -->
-  <section class="story">
-    <h2>About me</h2>
+      <!--
+        NOW: what you're doing currently. Keep it short and concrete, with links.
+        Each <li> is one item. Copy one to add more. Replace the [bracketed] text.
+      -->
+      <section class="now">
+        <h2>What I'm working on now</h2>
+        <p>[One or two sentences on your main focus right now: the problem you're spending your time on and why it matters.]</p>
+        <ul class="now-list">
+          <li><b>[Day job]</b> [What you're working on at Merck, at the level you're comfortable sharing publicly.]</li>
+          <li><b>Benchmarking ML for multispecific antibodies</b> [One line on what you found.] <a href="https://github.com/drewsinegra/gnn-noise-multispecifics">Repo →</a></li>
+          <li><b>Tracking the AI-for-biotech landscape</b> [One line on what you're charting and why.] <a href="https://github.com/drewsinegra/techbio-charts">Charts →</a></li>
+          <li><b>[Next project]</b> [Something you're starting or exploring.]</li>
+        </ul>
+      </section>
+
+      <section class="story">
+        <h2>About me</h2>
     <p>From a small town of ~1000 people in Central Pennsylvania, I studied Chemistry at the University of Virginia
     before completing my PhD in Chad Mirkin's group at Northwestern. There, I worked to both build new nanoparticle platforms for DNA and RNA delivery,
     as well as collect large datasets on where the nanoparticles go and work in the body. This led to my interest in characterizing the structures of complex
     delivery systems (proteins, nanoparticles), collecting a ton of data on their structure and the biological response, and building models to predict how
     structure determines activity!</p>
-  </section>
+      </section>
+
+    </div>
+  </main>
 
   <footer>© 2026 Drew Sinegra</footer>
 </div>

@@ -111,41 +111,51 @@ footer { margin-top: 72px; font-size: 14px; color: var(--faint); }
 .lightbox .next { right: 16px; }
 .lightbox .close { top: 32px; right: 16px; transform: none; }
 
-/* ---------- Home: two columns ---------- */
-.home { display: grid; grid-template-columns: 1.35fr 1fr; gap: 56px; align-items: start; }
-.home-left h1 { font-size: 56px; line-height: 1.05; margin: 22px 0 14px; letter-spacing: -0.02em; }
-.home-left .lede { font-size: 19px; color: var(--muted); margin: 0 0 22px; max-width: 460px; }
-.home-right { display: flex; flex-direction: column; gap: 12px; margin-top: 64px; }
-.home-right .tile { padding: 16px 18px; }
-.home-right .tile b { font-size: 18px; }
-.home-right .tile span { font-size: 14px; }
-.home-right .tile:hover { transform: translateX(4px); }
+/* ---------- Home: sidebar + reading column ---------- */
+body.home-page .wrap { max-width: 1060px; }
+.home { display: grid; grid-template-columns: 290px 1fr; gap: 72px; align-items: start; padding-top: 40px; }
+.sidebar { position: sticky; top: 32px; }
+.sidebar h1 { font-size: 38px; line-height: 1.1; margin: 18px 0 10px; letter-spacing: -0.02em; }
+.sidebar .lede { font-size: 16px; color: var(--muted); margin: 0 0 18px; }
+.sidebar .links { margin-bottom: 26px; }
+.sidebar .links a { padding: 5px 12px; font-size: 13px; }
+.tiles-col { display: flex; flex-direction: column; gap: 10px; }
+.tiles-col .tile { padding: 13px 16px; }
+.tiles-col .tile b { font-size: 17px; margin-bottom: 2px; }
+.tiles-col .tile span { font-size: 13.5px; line-height: 1.5; }
+.tiles-col .tile:hover { transform: translateX(4px); }
 
 /* circular photo with the orbit animation around it */
-.avatar { position: relative; width: 210px; height: 210px; }
+.avatar { position: relative; width: 180px; height: 180px; margin-left: -10px; }
 .avatar .orbits { position: absolute; inset: 0; width: 100%; height: 100%; }
 .avatar .orbit { transform-origin: 100px 100px; animation: spin 28s linear infinite; }
 .avatar .orbit2 { transform-origin: 100px 100px; animation: spin 40s linear infinite reverse; }
 .headshot {
-  position: absolute; inset: 26px; border-radius: 50%; overflow: hidden;
+  position: absolute; inset: 22px; border-radius: 50%; overflow: hidden;
   background: var(--accent-soft); border: 3px solid var(--card); box-shadow: 0 0 0 1px var(--rule);
   display: grid; place-items: center;
 }
-.headshot span { font-family: "Fraunces", Georgia, serif; font-size: 42px; color: var(--accent); }
+.headshot span { font-family: "Fraunces", Georgia, serif; font-size: 36px; color: var(--accent); }
 .headshot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 @media (prefers-reduced-motion: reduce) { .avatar .orbit, .avatar .orbit2 { animation: none; } }
 
-@media (max-width: 720px) {
-  .home { grid-template-columns: 1fr; gap: 32px; }
-  .home-right { margin-top: 0; }
-  .home-left h1 { font-size: 40px; }
-  .avatar { width: 168px; height: 168px; }
-  .headshot { inset: 21px; }
+/* reading column */
+.content { max-width: 640px; padding-top: 12px; }
+.content h2 { font-size: 28px; margin: 0 0 16px; }
+.content p { font-size: 18px; line-height: 1.75; color: var(--ink); margin: 0 0 18px; }
+.content section + section { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--rule); }
+.now-list { list-style: none; padding: 0; margin: 8px 0 0; }
+.now-list li {
+  position: relative; padding: 14px 0 14px 22px; border-top: 1px solid var(--rule);
+  font-size: 16.5px; line-height: 1.6; color: var(--muted);
 }
+.now-list li:last-child { border-bottom: 1px solid var(--rule); }
+.now-list li::before { content: ""; position: absolute; left: 2px; top: 24px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.now-list li b { color: var(--ink); display: block; }
+.now-list li a { white-space: nowrap; text-decoration: none; font-weight: 600; }
 
-/* ---------- Home: story section ---------- */
-.story { max-width: 620px; margin-top: 88px; padding-top: 40px; border-top: 1px solid var(--rule); }
-.story h2 { font-size: 26px; margin: 0 0 14px; }
-.story h2 + p { margin-top: 0; }
-.story p { color: var(--muted); margin: 0 0 16px; }
-.story p + h2 { margin-top: 40px; }
+@media (max-width: 820px) {
+  .home { grid-template-columns: 1fr; gap: 48px; padding-top: 16px; }
+  .sidebar { position: static; }
+  .content p { font-size: 17px; }
+}
