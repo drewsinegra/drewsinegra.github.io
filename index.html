@@ -53,18 +53,27 @@
 
     <!-- MAIN COLUMN: what people should actually read -->
     <div class="content">
+      <!--
+        ANIMATED HEADLINE
+        Edit the phrases in data-phrases, separated by | . They type out one after another, after "I build".
+      -->
+      <div class="headline">
+        <p class="hi">Hi, I'm Drew.</p>
+        <h2 class="typing">I build <span class="typed" data-phrases="vaccines that hold together.|models that predict what works.|experiments that teach the model.|nanoparticles that go where they should."></span><span class="cursor" aria-hidden="true"></span></h2>
+      </div>
+
       <section class="story">
-        <p>I'm currently working at Merck(known as MSD outside of the USA) on developing new biologics and vaccines. I specifically enjoy working on challenging problems which combine experiments, molecular simulations, and models.
+        <p>I'm currently working at <a href="https://www.merck.com">Merck</a> (known as MSD outside of the USA) on developing new biologics and vaccines. I specifically enjoy working on challenging problems which combine experiments, molecular simulations, and models.
         I really enjoy understanding how we can predict, analyze, and understand the response to complex therapeutic and vaccine proteins.</p>
-        <p>Previously, I worked at Siemens Healthineers, where I developed new high-throughput diagnostic tests and programmed automation. In the year I worked there, 
+        <p>Previously, I worked at <a href="https://www.siemens-healthineers.com">Siemens Healthineers</a>, where I developed new high-throughput diagnostic tests and programmed automation. In the year I worked there, 
           I shipped two new clinical chemistry assays which generate ~$1M revenue.
            </p>
 
-        <p>I completed my PhD in Chad Mirkin's group at Northwestern. There, I worked to both build new nanoparticle platforms for DNA and RNA delivery,
+        <p>I completed my PhD in <a href="https://mirkin-group.northwestern.edu">Chad Mirkin's group</a> at Northwestern. There, I worked to both build new nanoparticle platforms for DNA and RNA delivery,
         as well as collect large datasets on where the nanoparticles go and work in the body. This led to my interest in characterizing the structures of complex
         delivery systems (proteins, nanoparticles), collecting a ton of data on their structure and the biological response, and building models to predict how
         structure determines activity!</p>
-        <p> I grew up in a small town of ~1000 people in Millville, PA. My high school graduating class was 45 people. I was fortunate to attend U.Va. where I learned a lot and got exposure to research
+        <p> I grew up in a small town of ~1000 people in <a href="https://en.wikipedia.org/wiki/Millville,_Pennsylvania">Millville, PA</a>. My high school graduating class was 45 people. I was fortunate to attend <a href="https://www.virginia.edu">U.Va.</a> where I learned a lot and got exposure to research
           I appreciated the grit, comraderie, and hustle it takes to understand that you can still compete with anyone, even if you're from somewhere where everyone counts you out.</p>
         
         <p>Feel free to send me an email or add me on LinkedIn if you want to connect, discuss some ideas, or ride/ski sometime!</p>
@@ -84,5 +93,25 @@
 </script>
 
 </div>
+<script>
+  // Typing headline: cycles through the phrases in data-phrases.
+  (function () {
+    var el = document.querySelector('.typed');
+    if (!el) return;
+    var phrases = el.getAttribute('data-phrases').split('|');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { el.textContent = phrases[0]; return; }
+    var i = 0, n = 0, deleting = false;
+    function tick() {
+      var full = phrases[i];
+      n += deleting ? -1 : 1;
+      el.textContent = full.slice(0, n);
+      var wait = deleting ? 28 : 55;
+      if (!deleting && n === full.length) { deleting = true; wait = 2200; }
+      else if (deleting && n === 0) { deleting = false; i = (i + 1) % phrases.length; wait = 350; }
+      setTimeout(tick, wait);
+    }
+    tick();
+  })();
+</script>
 </body>
 </html>
