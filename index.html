@@ -54,8 +54,9 @@
     <!-- MAIN COLUMN: what people should actually read -->
     <div class="content">
       <section class="story">
-        <p>I'm currently working at Merck on developing new biologics and vaccines. I specifically enjoy [x] </p>
-        <p>Previously, I worked briefly at Siemens Healthineers, where I developed new high-throughput diagnostic tests and programmed automation. In the year I worked there, 
+        <p>I'm currently working at Merck(known as MSD outside of the USA) on developing new biologics and vaccines. I specifically enjoy working on challenging problems which combine experiments, molecular simulations, and models.
+        I really enjoy understanding how we can predict, analyze, and understand the response to complex therapeutic and vaccine proteins.</p>
+        <p>Previously, I worked at Siemens Healthineers, where I developed new high-throughput diagnostic tests and programmed automation. In the year I worked there, 
           I shipped two new clinical chemistry assays
            </p>
 
@@ -68,7 +69,17 @@
     </div>
   </main>
 
-  <footer>© 2026 Drew Sinegra</footer>
+<footer>
+  <p id="last-updated"></p>
+</footer>
+
+<script>
+  const date = new Date(document.lastModified);
+  const options = { year: 'numeric', month: 'long', day: 'numeric' };
+  document.getElementById('last-updated').textContent = 
+    `Last updated: ${date.toLocaleDateString('en-US', options)}`;
+</script>
+
 </div>
 </body>
 </html>
