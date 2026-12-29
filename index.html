@@ -14,9 +14,9 @@
 <div class="wrap">
   <!-- Small links at the top. Add one by copying an <a> line. -->
   <div class="toplinks">
-    <a href="work.html">Work</a>
+    <a href="projects.html">Projects</a>
+    <a href="writing.html">Writing</a>
     <a href="outside.html">Outside</a>
-    <a href="https://github.com/drewsinegra/techbio-charts">Charts</a>
   </div>
 
   <main class="home">
@@ -78,6 +78,12 @@
         
         <p>Feel free to send me an email or add me on LinkedIn if you want to connect, discuss some ideas, or ride/ski sometime!</p>
       </section>
+
+      <!-- RECENT WRITING: fills itself in from posts.js (edit that file to add posts). -->
+      <section class="recent">
+        <div class="recent-head"><h2>Recent writing</h2><a href="writing.html">All writing →</a></div>
+        <ul class="post-list" data-limit="3"></ul>
+      </section>
     </div>
   </main>
 
@@ -113,5 +119,6 @@
     tick();
   })();
 </script>
+<script src="posts.js"></script>
 </body>
 </html>

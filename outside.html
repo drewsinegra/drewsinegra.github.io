@@ -15,7 +15,8 @@
     <a class="name" href="index.html">Drew Sinegra</a>
     <ul>
       <li><a href="index.html">Home</a></li>
-      <li><a href="work.html">Work</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="writing.html">Writing</a></li>
       <li><a href="outside.html" class="active">Outside</a></li>
       <li><a href="cv.pdf">CV</a></li>
     </ul>
@@ -76,6 +77,27 @@
   document.querySelectorAll('.gallery img').forEach(function (img) {
     function swap() { img.parentElement.textContent = img.alt; }
     if (img.complete && img.naturalWidth === 0) swap(); else img.addEventListener('error', swap);
+  });
+
+
+  // Each album shows one photo at a time with arrows. Click the photo to see it full size.
+  document.querySelectorAll('.gallery').forEach(function (g) {
+    var figs = Array.prototype.slice.call(g.querySelectorAll('figure'));
+    if (!figs.length) return;
+    g.classList.add('carousel');
+    var at = 0;
+    var bar = document.createElement('div'); bar.className = 'car-bar';
+    bar.innerHTML = '<button class="car-prev" aria-label="Previous photo">‹</button><span class="car-count"></span><button class="car-next" aria-label="Next photo">›</button>';
+    g.appendChild(bar);
+    function go(i) {
+      at = (i + figs.length) % figs.length;
+      figs.forEach(function (f, k) { f.classList.toggle('on', k === at); });
+      bar.querySelector('.car-count').textContent = (at + 1) + ' / ' + figs.length;
+    }
+    bar.querySelector('.car-prev').addEventListener('click', function () { go(at - 1); });
+    bar.querySelector('.car-next').addEventListener('click', function () { go(at + 1); });
+    if (figs.length < 2) bar.classList.add('single');
+    go(0);
   });
 
   // Click a photo to see it full size. Esc or click to close, arrow keys to move.
