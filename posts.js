@@ -5,12 +5,6 @@
 // ============================================================
 var POSTS = [
   {
-    title: "[Your first Substack post title]",
-    date: "[Jan 2027]",
-    url: "https://YOURNAME.substack.com",
-    blurb: "[One line on what the post is about.]"
-  },
-  {
     title: "AI drug discovery, charted",
     date: "2026",
     url: "https://drewsinegra.github.io/techbio-charts/",
